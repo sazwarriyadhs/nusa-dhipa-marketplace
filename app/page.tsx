@@ -76,6 +76,9 @@ export default function Home() {
             <Link href="#about" className="transition hover:text-[#A18450]">
               About
             </Link>
+            <Link href="https://www.nusadhipa.shop/" className="transition hover:text-[#A18450]">
+              NUSA-DHIPA MEDIA
+            </Link>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -302,6 +305,9 @@ export default function Home() {
             </Link>
             <Link href="/contact" className="hover:text-[#A18450]">
               Contact
+            </Link>
+            <Link href="https://www.nusadhipa.shop/" className="hover:text-[#A18450]">
+              NUSA-DHIPA MEDIA
             </Link>
           </div>
 
