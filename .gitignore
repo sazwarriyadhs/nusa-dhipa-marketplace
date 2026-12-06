@@ -49,3 +49,12 @@ Thumbs.db
 *.tmp
 *.bak
 *.swp
+# Next.js and Node dependencies
+/node_modules/
+/.next/
+/.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Exclude local favicon backup
+app/favicon.ico.backup
